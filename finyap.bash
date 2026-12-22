@@ -70,7 +70,7 @@ C_PINK=$'\033[1;35m'
 C_BLUE=$'\033[1;34m'
 C_GREY=$'\033[2m'
 
-echo -e "finyap v${FINYAP_VERSION} - https://github.com/hiAndrewQuinn/finyap - https://finbug.xyz/ - https://andrew-quinn.me/"
+echo -e "finyap v${FINYAP_VERSION} - https://github.com/hiAndrewQuinn/finyap - https://finnish.andrew-quinn.me/ - https://andrew-quinn.me/"
 echo -e "Found a bug? Report it at https://github.com/hiAndrewQuinn/finyap/issues/new?labels=bug"
 
 # --- Sanity Checks ---
@@ -349,7 +349,7 @@ for i in "${!words_in_sentence[@]}"; do
     fzf --ignore-case --layout=reverse --border \
       --prompt="  ${ciphered_current} " \
       --preview="bash -c 'run_fzf_preview \"\$1\" \"\$2\"' -- {q} {}" \
-      --header="${C_BLUE}https://github.com/hiAndrewQuinn/finyap - https://finbug.xyz/ - https://andrew-quinn.me/${C_RESET}" \
+      --header="${C_BLUE}https://github.com/hiAndrewQuinn/finyap - https://finnish.andrew-quinn.me/ - https://andrew-quinn.me/${C_RESET}" \
       --header-first \
       --preview-window="up,80%,wrap,border-sharp")
   end_time=$(date +%s.%N)
