@@ -137,7 +137,7 @@ run_game_round() {
   echo "practice-scenarios: [${current_tsv_index}/${total_tsv_files}] ${scenario_file}"
   echo "practice-scenarios: [${current_round}/${total_rounds}]"
   echo ""
-  echo "finyap v${FINYAP_VERSION} - https://github.com/hiAndrewQuinn/finyap - https://finbug.xyz/ - https://andrew-quinn.me/"
+  echo "finyap v${FINYAP_VERSION} - https://github.com/hiAndrewQuinn/finyap - https://finnish.andrew-quinn.me/ - https://andrew-quinn.me/"
   echo "Found a bug? Report it at https://github.com/hiAndrewQuinn/finyap/issues/new?labels=bug"
   echo ""
 
